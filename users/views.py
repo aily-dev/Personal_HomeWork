@@ -10,6 +10,7 @@ class Register_Api(generics.CreateAPIView):
     serializer_class = RegisterSerializer
 
 
+
 class Current_User_Api(APIView):
     permission_classes = [IsAuthenticated]
 
